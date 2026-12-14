@@ -28,6 +28,7 @@ One Browser only connects to the places you choose or that a feature needs:
 - The private DNS provider you pick (for example Quad9, Cloudflare, Mullvad, AdGuard or NextDNS), which then answers the app's DNS lookups.
 - Cloudflare (www.cloudflare.com/cdn-cgi/trace), only when you test a connection or open "What sites see", to show which IP address and country websites see.
 - GitHub (raw.githubusercontent.com), about once a week, to download updated ad, tracker and phishing lists. This is a plain download that sends nothing about you; like any website, GitHub sees the IP address it comes from.
+- On Windows, pages are drawn by Microsoft Edge WebView2, a part of Windows that Microsoft updates. Windows may send Microsoft its own diagnostic data under your Windows privacy settings. One Browser turns off WebView2's SmartScreen site checks, so the app itself sends no browsing data to Microsoft.
 
 These services have their own privacy policies. One Browser does not send them anything about you beyond what each connection needs.
 
