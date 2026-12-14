@@ -49,4 +49,4 @@ If this policy changes, we will update this page and the date at the top.
 
 ## Contact
 
-Questions about privacy: contact PICAD Pvt Ltd through the developer contact details on the One Browser page in the App Store, Google Play or Microsoft Store.
+Questions about privacy: ismailahmedmv@gmail.com
